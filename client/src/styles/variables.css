@@ -1,0 +1,16 @@
+:root {
+    --primary-color: #285A48;
+    --secondary-color: #408A71;
+    --text-color:#091413;
+    --hover-color:#B0E4CC;
+    --box-shadow: rgba(8,7,16,0.6);
+    --font-family: Verdana, Geneva, sans-serif;
+}
+
+[data-theme="dark"] {
+    --primary-color:#000000;
+    --secondary-color: #222222;
+    --text-color: #1DCD9F;
+    --hover-color: #169976;
+    --box-shadow: #408A71;
+}
